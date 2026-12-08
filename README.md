@@ -4,11 +4,15 @@
 
 <p align="center"><a href="https://github.com/tcballard/omarchy-badges"><img alt="Built for Omarchy: Theme" height="20" src="https://raw.githubusercontent.com/tcballard/omarchy-badges/75975e5b5bf75e7ede3764bcd2950046f7abfe2c/badges/v1/omarchy-theme.svg"></a></p>
 
+![Cosmos running on Omarchy with the Carina Nebula Complex wallpaper.](preview.webp)
+
 ![Six Cosmos wallpapers, showing Carina, Orion, the Milky Way core, the Large Magellanic Cloud, Fornax A and Abell 3128.](docs/wallpapers.jpg)
 
 Violet marks the active selection against a near-black desktop. Blue and cyan pick out cool starlight, while amber and rose echo the dust in Carina and Orion.
 
 The wallpaper set adapts [Roman’s first images](https://science.nasa.gov/mission/roman-space-telescope/first-images/), released by NASA with STScI and Caltech/IPAC. The six default wallpapers are 3840 × 2160 WebP images (quality 88), derived from the AI-assisted enlargements. Together they take up 15.0 MB. [Image-processing credits and source acknowledgements](CREDITS.md).
+
+![Cosmos running on Omarchy with the Orion Nebula wallpaper.](docs/orion-desktop.webp)
 
 ## Install
 
