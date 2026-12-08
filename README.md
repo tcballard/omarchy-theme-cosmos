@@ -1,36 +1,27 @@
-<h1 align="center">Omarchy Theme Starter</h1>
+<h1 align="center">Cosmos</h1>
 
-<p align="center">An original semantic palette to develop into your own Omarchy theme.</p>
+<p align="center">A dark Omarchy theme with six 8K views from the Nancy Grace Roman Space Telescope.</p>
 
 <p align="center"><a href="https://github.com/tcballard/omarchy-badges"><img alt="Built for Omarchy: Theme" height="20" src="https://raw.githubusercontent.com/tcballard/omarchy-badges/75975e5b5bf75e7ede3764bcd2950046f7abfe2c/badges/v1/omarchy-theme.svg"></a></p>
 
-Development starter for Omarchy projects. Initialize it once, then replace the example with your product.
+![Six Cosmos wallpapers, showing Carina, Orion, the Milky Way core, the Large Magellanic Cloud, Fornax A and Abell 3128.](docs/wallpapers.jpg)
 
-Original starter; no external product inspiration has been declared. Add prominent credit here when adapting an existing project.
+Violet marks the active selection against a near-black desktop. Blue and cyan pick out cool starlight, while amber and rose echo the dust in Carina and Orion.
 
-**Start here:** [Create and initialize your repository](docs/SETUP.md).
+The wallpaper set adapts [Roman’s first images](https://science.nasa.gov/mission/roman-space-telescope/first-images/), released by NASA with STScI and Caltech/IPAC. Each wallpaper is a 16:9, 8192 × 4608 enlargement with AI-reconstructed detail. [Image-processing credits and source acknowledgements](CREDITS.md).
 
-**Preview:** a real on-device screenshot is pending. No screenshot or desktop acceptance is claimed.
+## Install
+
+On Omarchy, run the following command to install and apply Cosmos.
+
+```sh
+omarchy theme install https://github.com/tcballard/omarchy-theme-cosmos
+```
+
+Use `omarchy theme bg next` to cycle through the six wallpapers. The current Quattro installer derives the local directory name `theme-cosmos` from this repository URL.
 
 ## Development
 
-Run the portable checks from the repository root:
+Run `./tests/run` for the portable checks. [Desktop testing](docs/DEVELOPMENT.md) · [Theme layout](ARCHITECTURE.md) · [Live test record](docs/ACCEPTANCE.json).
 
-```bash
-./tests/run
-```
-
-[Build, run and remove](docs/DEVELOPMENT.md) · [Architecture](ARCHITECTURE.md) · [Release process](docs/RELEASE.md)
-
-## Compatibility
-
-Intended target: Omarchy 4 / Hyprland. Exact installed Omarchy versions tested: **none yet**.
-Portable validation covers structure and metadata; it does not establish live desktop compatibility. Record actual tests in [acceptance evidence](docs/ACCEPTANCE.json).
-
-## Credits
-
-Built from [Build Omarchy Themes](https://github.com/tcballard/build-omarchy-themes) guidance and the Omarchy template set. [Sources, inspiration and assets](CREDITS.md).
-
-## Licence
-
-[MIT](LICENSE). Third-party software and media retain their own licences.
+Theme configuration and code are [MIT-licensed](LICENSE). Wallpaper sources and processing credits are listed in [CREDITS.md](CREDITS.md).
