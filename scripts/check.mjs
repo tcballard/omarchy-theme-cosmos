@@ -10,6 +10,7 @@ export function check(base=root) {
   const tree=files(base);
   for(const f of tree) {
     if(f.startsWith('.template/blueprint/') || f.startsWith('scripts/') || f.startsWith('tests/')) continue;
+    if (/\.(?:webp|png|jpe?g)$/i.test(f)) continue;
     assert(!/@@[A-Z_]+@@/.test(fs.readFileSync(path.join(base,f),'utf8')),`Unresolved token in ${f}`);
   }
   const read=f=>fs.readFileSync(path.join(base,f),'utf8');
